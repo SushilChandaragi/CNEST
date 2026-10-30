@@ -5,6 +5,7 @@ import {
   Banknote,
   Brain,
   Building2,
+  CheckCircle2,
   Compass,
   Cpu,
   Eye,
@@ -16,6 +17,7 @@ import {
   MapPin,
   Phone,
   Rocket,
+  Sparkles,
   Target,
   Users,
 } from 'lucide-react';
@@ -286,13 +288,31 @@ const AboutPage: React.FC = () => {
             <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed mb-8">
               A Government of Karnataka-supported Technology Business Incubator at KLE Technological University, Dr. M. S. Sheshgiri Campus, Belagavi.
             </p>
-            <div className="flex flex-wrap justify-center gap-3 text-sm font-semibold text-gray-600 dark:text-gray-300">
+            <div className="flex flex-wrap justify-center gap-3 text-sm font-semibold text-gray-600 dark:text-gray-300 mb-8">
               <span className="px-4 py-2 rounded-lg bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-sm">
                 Government of Karnataka | TBI 2.0
               </span>
               <span className="px-4 py-2 rounded-lg bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-sm">
                 KLE Technological University
               </span>
+            </div>
+
+            {/* Hero Institutional Partner Ribbon */}
+            <div className="inline-flex flex-wrap items-center justify-center gap-3 sm:gap-4 p-2 sm:px-5 sm:py-2.5 rounded-2xl bg-white/90 dark:bg-gray-800/90 border border-gray-200/90 dark:border-gray-700 shadow-md backdrop-blur-md">
+              <span className="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400 px-1">
+                Supported Under TBI 2.0 By
+              </span>
+              <div className="flex items-center gap-3 sm:gap-4 flex-wrap justify-center">
+                <div className="bg-white px-3 py-1.5 rounded-xl border border-gray-200/60 shadow-sm flex items-center h-10 hover:shadow-md transition-shadow">
+                  <img src="/logos/govt-of-karnataka-transparent.png" alt="Government of Karnataka - Dept. of E, IT & Bt" className="h-6 w-auto object-contain" />
+                </div>
+                <div className="bg-white px-3 py-1.5 rounded-xl border border-gray-200/60 shadow-sm flex items-center h-10 hover:shadow-md transition-shadow">
+                  <img src="/logos/k-tech-transparent.png" alt="K-tech" className="h-5 w-auto object-contain" />
+                </div>
+                <div className="bg-white px-3 py-1.5 rounded-xl border border-gray-200/60 shadow-sm flex items-center h-10 hover:shadow-md transition-shadow">
+                  <img src="/logos/startup-karnataka-transparent.png" alt="Startup Karnataka" className="h-6 w-auto object-contain" />
+                </div>
+              </div>
             </div>
           </div>
         </header>
@@ -328,6 +348,133 @@ const AboutPage: React.FC = () => {
                   <p className="text-blue-200 text-sm">Powering the Beyond Bengaluru ecosystem</p>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Institutional Backing & Ecosystem Showcase */}
+        <section id="institutional-backing" className="mb-24 cnest-reveal" aria-labelledby="institutional-backing-heading">
+          <div className="bg-gradient-to-b from-slate-50 via-white to-slate-50 dark:from-gray-800/80 dark:via-gray-800 dark:to-gray-900 border border-slate-200/80 dark:border-gray-700 rounded-3xl p-6 sm:p-10 md:p-12 shadow-xl">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-xs font-bold uppercase tracking-widest mb-4 border border-blue-200 dark:border-blue-800">
+                <Sparkles className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+                Institutional Ecosystem & Governance
+              </div>
+              <h2 id="institutional-backing-heading" className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white mb-4">
+                Powered by the Government of Karnataka
+              </h2>
+              <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+                As a recognized Technology Business Incubator under the state&apos;s <span className="font-semibold text-gray-900 dark:text-white">TBI 2.0 framework</span>, CNEST is backed by ₹10 Crores in government funding and deeply integrated into Karnataka&apos;s premier innovation architecture.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 cnest-reveal-stagger mb-8">
+              {/* Card 1: Govt of Karnataka */}
+              <article className="group bg-white dark:bg-gray-800 rounded-2xl p-6 md:p-7 border-2 border-slate-100 dark:border-gray-700 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                  <div className="bg-slate-50 dark:bg-white rounded-xl p-3 mb-5 flex items-center justify-center h-20 border border-slate-200/80 shadow-sm group-hover:shadow-md transition-shadow">
+                    <img
+                      src="/logos/govt-of-karnataka-transparent.png"
+                      alt="Government of Karnataka - Dept. of E, IT & Bt"
+                      className="max-h-12 max-w-[92%] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-50 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 mb-3 border border-amber-200 dark:border-amber-800">
+                    Nodal Department
+                  </div>
+                  <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
+                    Dept. of E, IT & Bt
+                  </h3>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
+                    The Department of Electronics, IT, BT and S&amp;T sanctions funding and policy frameworks to spur deep-tech entrepreneurship across North Karnataka.
+                  </p>
+                </div>
+                <div className="pt-4 border-t border-gray-100 dark:border-gray-700/60">
+                  <span className="text-xs font-semibold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
+                    ₹10 Cr Capital Grant Provider
+                  </span>
+                </div>
+              </article>
+
+              {/* Card 2: K-tech */}
+              <article className="group bg-white dark:bg-gray-800 rounded-2xl p-6 md:p-7 border-2 border-slate-100 dark:border-gray-700 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                  <div className="bg-slate-50 dark:bg-white rounded-xl p-3 mb-5 flex items-center justify-center h-20 border border-slate-200/80 shadow-sm group-hover:shadow-md transition-shadow">
+                    <img
+                      src="/logos/k-tech-transparent.png"
+                      alt="K-tech - Karnataka Innovation Technology Society"
+                      className="max-h-9 max-w-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="inline-block px-3 py-1 rounded-full text-xs font-bold bg-blue-50 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 mb-3 border border-blue-200 dark:border-blue-800">
+                    Technology & Labs
+                  </div>
+                  <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
+                    K-tech Innovation Hub
+                  </h3>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
+                    Connecting CNEST startups to Karnataka&apos;s shared instrumentation facilities, prototyping centers, and specialized domain mentoring networks.
+                  </p>
+                </div>
+                <div className="pt-4 border-t border-gray-100 dark:border-gray-700/60">
+                  <span className="text-xs font-semibold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
+                    Statewide Tech & Lab Access
+                  </span>
+                </div>
+              </article>
+
+              {/* Card 3: Startup Karnataka */}
+              <article className="group bg-white dark:bg-gray-800 rounded-2xl p-6 md:p-7 border-2 border-slate-100 dark:border-gray-700 shadow-md hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+                <div>
+                  <div className="bg-slate-50 dark:bg-white rounded-xl p-3 mb-5 flex items-center justify-center h-20 border border-slate-200/80 shadow-sm group-hover:shadow-md transition-shadow">
+                    <img
+                      src="/logos/startup-karnataka-transparent.png"
+                      alt="Startup Karnataka"
+                      className="max-h-12 max-w-[85%] w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="inline-block px-3 py-1 rounded-full text-xs font-bold bg-indigo-50 dark:bg-indigo-900/30 text-indigo-800 dark:text-indigo-300 mb-3 border border-indigo-200 dark:border-indigo-800">
+                    Ecosystem & Grants
+                  </div>
+                  <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">
+                    Startup Karnataka
+                  </h3>
+                  <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
+                    Empowering innovators with direct pathways to Idea2PoC / Elevate grant schemes, regulatory sandbox testing, and investor demo days.
+                  </p>
+                </div>
+                <div className="pt-4 border-t border-gray-100 dark:border-gray-700/60">
+                  <span className="text-xs font-semibold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
+                    Direct Pipeline to State Grants
+                  </span>
+                </div>
+              </article>
+            </div>
+
+            {/* University Anchor & Beyond Bengaluru Banner */}
+            <div className="rounded-2xl bg-white dark:bg-gray-800/90 border border-gray-200/80 dark:border-gray-700 p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+              <div className="flex items-center gap-3.5">
+                <div className="w-11 h-11 rounded-xl bg-blue-100 dark:bg-blue-900/50 flex items-center justify-center flex-shrink-0 text-blue-600 dark:text-blue-400">
+                  <Award className="w-5 h-5" />
+                </div>
+                <div>
+                  <h4 className="font-bold text-gray-900 dark:text-white text-sm sm:text-base">
+                    Anchored at KLE Technological University, Belagavi
+                  </h4>
+                  <p className="text-xs text-gray-500 dark:text-gray-400">
+                    Dr. M. S. Sheshgiri Campus · Section 8 Registered Entity · Supported under TBI 2.0
+                  </p>
+                </div>
+              </div>
+              <span className="px-4 py-2 rounded-full bg-blue-50 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 text-xs font-bold uppercase tracking-wider whitespace-nowrap border border-blue-200 dark:border-blue-800">
+                Beyond Bengaluru Mission
+              </span>
             </div>
           </div>
         </section>

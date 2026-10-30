@@ -58,7 +58,7 @@ const About: React.FC = () => {
                         <li className="flex items-start gap-2"><span className="text-blue-300 font-bold mt-0.5">•</span>5,100 sq. ft. dedicated incubation space</li>
                         <li className="flex items-start gap-2"><span className="text-blue-300 font-bold mt-0.5">•</span>Strategic tri-state location: Karnataka · Goa · Maharashtra</li>
                     </ul>
-                    <div className="flex items-center space-x-4">
+                    <div className="flex items-center space-x-4 mb-6">
                         <div className="flex flex-col">
                             <span className="text-3xl font-bold text-white">Govt</span>
                             <span className="text-blue-200 text-sm">Recognized</span>
@@ -67,6 +67,23 @@ const About: React.FC = () => {
                         <div className="flex flex-col">
                             <span className="text-3xl font-bold text-white">₹10Cr+</span>
                             <span className="text-blue-200 text-sm">Government Funding</span>
+                        </div>
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-blue-800/80">
+                        <span className="text-xs font-semibold text-blue-200 uppercase tracking-wider">
+                            Official Partners:
+                        </span>
+                        <div className="flex items-center gap-2.5 flex-wrap">
+                            <div className="bg-white px-2.5 py-1 rounded-lg shadow-sm flex items-center h-8 hover:shadow transition-shadow">
+                                <img src="/logos/govt-of-karnataka-transparent.png" alt="Government of Karnataka - Dept. of E, IT & Bt" className="h-5 w-auto object-contain" />
+                            </div>
+                            <div className="bg-white px-2.5 py-1 rounded-lg shadow-sm flex items-center h-8 hover:shadow transition-shadow">
+                                <img src="/logos/k-tech-transparent.png" alt="K-tech" className="h-4 w-auto object-contain" />
+                            </div>
+                            <div className="bg-white px-2.5 py-1 rounded-lg shadow-sm flex items-center h-8 hover:shadow transition-shadow">
+                                <img src="/logos/startup-karnataka-transparent.png" alt="Startup Karnataka" className="h-5 w-auto object-contain" />
+                            </div>
                         </div>
                     </div>
                 </div>
