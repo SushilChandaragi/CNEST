@@ -167,6 +167,18 @@ const Certificates: React.FC = () => {
         
         {/* Clean Wide Header */}
         <div className="text-center mb-10">
+          <div className="flex justify-center mb-6">
+            <img
+              src="/logos/cnest-wordmark-light.png"
+              alt="KLE CNEST"
+              className="h-14 sm:h-16 w-auto object-contain dark:hidden"
+            />
+            <img
+              src="/logos/cnest-wordmark-dark.png"
+              alt="KLE CNEST"
+              className="h-14 sm:h-16 w-auto object-contain hidden dark:block"
+            />
+          </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight mb-4">
             Claim Your <span className="bg-gradient-to-r from-blue-600 to-indigo-600 dark:from-blue-400 dark:to-indigo-400 bg-clip-text text-transparent">FLEDGE &apos;26</span> Certificate
           </h1>

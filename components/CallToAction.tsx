@@ -65,7 +65,21 @@ const CallToAction: React.FC = () => {
           </div>
 
           {/* Right Side - Apply for Incubation */}
-          <div className="bg-white dark:bg-gray-800 rounded-2xl p-10 shadow-2xl">
+          <div className="bg-white dark:bg-gray-800 rounded-2xl p-10 shadow-2xl border border-white/10 dark:border-gray-700">
+            <div className="flex justify-center mb-6">
+              <img
+                src="/logos/cnest-wordmark-light.png"
+                alt="KLE CNEST"
+                className="h-14 sm:h-16 w-auto object-contain dark:hidden"
+                loading="lazy"
+              />
+              <img
+                src="/logos/cnest-wordmark-dark.png"
+                alt="KLE CNEST"
+                className="h-14 sm:h-16 w-auto object-contain hidden dark:block"
+                loading="lazy"
+              />
+            </div>
             <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white mb-4 text-center">
               Apply for Incubation
             </h2>

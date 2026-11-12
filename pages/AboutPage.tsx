@@ -276,9 +276,17 @@ const AboutPage: React.FC = () => {
           <div className="absolute top-8 left-[8%] w-16 h-16 rounded-full bg-blue-200/60 dark:bg-blue-500/20 blur-sm cnest-float-slow pointer-events-none" aria-hidden="true"></div>
           <div className="absolute top-24 right-[7%] w-10 h-10 rounded-xl bg-indigo-200/70 dark:bg-indigo-400/20 rotate-12 cnest-float-delayed pointer-events-none" aria-hidden="true"></div>
           <div className="relative z-10">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-700 dark:text-blue-300 text-sm font-bold uppercase tracking-widest mb-6">
-              <span className="w-2 h-2 rounded-full bg-blue-600 dark:bg-blue-400" aria-hidden="true"></span>
-              CNEST TBI
+            <div className="flex justify-center mb-6">
+              <img
+                src="/logos/cnest-wordmark-light.png"
+                alt="KLE CNEST - Center for Next-Gen Entrepreneurship in Science & Technology Foundation"
+                className="h-16 sm:h-20 w-auto object-contain dark:hidden"
+              />
+              <img
+                src="/logos/cnest-wordmark-dark.png"
+                alt="KLE CNEST - Center for Next-Gen Entrepreneurship in Science & Technology Foundation"
+                className="h-16 sm:h-20 w-auto object-contain hidden dark:block"
+              />
             </div>
             <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 dark:text-white leading-tight mb-6">
               Centre for Next-Gen{' '}
@@ -459,9 +467,20 @@ const AboutPage: React.FC = () => {
 
             {/* University Anchor & Beyond Bengaluru Banner */}
             <div className="rounded-2xl bg-white dark:bg-gray-800/90 border border-gray-200/80 dark:border-gray-700 p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-              <div className="flex items-center gap-3.5">
-                <div className="w-11 h-11 rounded-xl bg-blue-100 dark:bg-blue-900/50 flex items-center justify-center flex-shrink-0 text-blue-600 dark:text-blue-400">
-                  <Award className="w-5 h-5" />
+              <div className="flex flex-col sm:flex-row items-center gap-4">
+                <div className="w-12 h-12 rounded-xl bg-slate-50 dark:bg-gray-900/80 border border-slate-200/70 dark:border-gray-700 p-2 flex items-center justify-center flex-shrink-0">
+                  <img
+                    src="/logos/cnest-icon-light.png"
+                    alt="CNEST Emblem"
+                    className="w-full h-full object-contain dark:hidden"
+                    loading="lazy"
+                  />
+                  <img
+                    src="/logos/cnest-icon-dark.png"
+                    alt="CNEST Emblem"
+                    className="w-full h-full object-contain hidden dark:block"
+                    loading="lazy"
+                  />
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 dark:text-white text-sm sm:text-base">

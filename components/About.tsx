@@ -87,14 +87,22 @@ const About: React.FC = () => {
                         </div>
                     </div>
                 </div>
-                <div className="relative h-64 lg:h-auto">
+                <div className="relative min-h-[280px] lg:h-auto flex items-center justify-center p-8">
                     <img 
                         src="https://images.unsplash.com/photo-1562774053-701939374585?w=800&h=600&fit=crop&q=80" 
                         alt="KLE Tech Campus - Innovation Hub" 
-                        className="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-60"
+                        className="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-50"
                         loading="lazy"
                     />
-                    <div className="absolute inset-0 bg-blue-900/40"></div>
+                    <div className="absolute inset-0 bg-gradient-to-br from-blue-950/75 via-blue-900/65 to-slate-950/80"></div>
+                    <div className="relative z-10 p-6 sm:p-8 rounded-2xl bg-slate-950/40 backdrop-blur-md border border-white/15 shadow-2xl flex items-center justify-center">
+                        <img
+                            src="/logos/cnest-vertical-dark.png"
+                            alt="KLE CNEST - Center for Next-Gen Entrepreneurship in Science & Technology Foundation"
+                            className="w-44 sm:w-52 h-auto object-contain drop-shadow-md"
+                            loading="lazy"
+                        />
+                    </div>
                 </div>
             </div>
         </div>

@@ -25,14 +25,17 @@ const Header: React.FC = () => {
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <Link to="/" className="flex-shrink-0 flex items-center gap-2">
-            <div className="w-10 h-10 bg-blue-600 dark:bg-blue-500 rounded-lg flex items-center justify-center text-white font-bold text-xl">
-              C
-            </div>
-            <div className="flex flex-col text-gray-900 dark:text-white">
-              <span className="font-bold text-lg leading-tight">CNEST</span>
-              <span className="text-xs text-gray-600 dark:text-gray-400">KLE Technological University</span>
-            </div>
+          <Link to="/" className="flex-shrink-0 flex items-center group" aria-label="CNEST Home">
+            <img
+              src="/logos/cnest-horizontal-light.png"
+              alt="KLE CNEST - Center for Next-Gen Entrepreneurship in Science & Technology Foundation"
+              className="h-11 sm:h-12 w-auto object-contain dark:hidden transition-transform duration-300 group-hover:scale-[1.02]"
+            />
+            <img
+              src="/logos/cnest-horizontal-dark.png"
+              alt="KLE CNEST - Center for Next-Gen Entrepreneurship in Science & Technology Foundation"
+              className="h-11 sm:h-12 w-auto object-contain hidden dark:block transition-transform duration-300 group-hover:scale-[1.02]"
+            />
           </Link>
           
           <div className="hidden lg:flex items-center gap-3 xl:gap-4">

@@ -8,12 +8,19 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
-            <h3 className="text-2xl font-bold mb-4">CNEST</h3>
+            <Link to="/" className="inline-block mb-4 group">
+              <img
+                src="/logos/cnest-horizontal-dark.png"
+                alt="KLE CNEST - Center for Next-Gen Entrepreneurship in Science & Technology Foundation"
+                className="h-12 sm:h-14 w-auto object-contain transition-opacity duration-200 group-hover:opacity-90"
+                loading="lazy"
+              />
+            </Link>
             <p className="text-gray-400 dark:text-gray-400 text-sm leading-relaxed">
               Centre for Next Gen Entrepreneurship in Science & Technology
             </p>
-            <div className="mt-4 text-gray-500 dark:text-gray-500 text-xs">
-              KLE Technological University
+            <div className="mt-3 text-gray-500 dark:text-gray-500 text-xs font-medium">
+              KLE Technological University, Belagavi
             </div>
           </div>
           
