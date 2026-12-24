@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250">
+  <style>
+    .bold-text { font-family: 'DM Sans', 'Montserrat', 'Inter', -apple-system, sans-serif; font-weight: 800; font-size: 82px; fill: #000000; letter-spacing: 2px; }
+    .sub-text { font-family: 'DM Sans', 'Montserrat', 'Inter', -apple-system, sans-serif; font-weight: 500; font-size: 38px; fill: #000000; letter-spacing: 18px; }
+  </style>
+
+  <!-- Red Icon Box -->
+  <rect x="0" y="0" width="250" height="250" fill="#C81E32" />
+
+  <!-- White Stylized Q / Clock Icon -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Q Circle Ring -->
+    <circle cx="125" cy="115" r="54" />
+    <!-- Q Tail (vertical down then left) -->
+    <path d="M 125,120 L 110,195 L 70,195" stroke-width="20" />
+  </g>
+
+  <!-- Brand Typography -->
+  <text x="320" y="130" class="bold-text">QUANTUMCLK</text>
+  <text x="325" y="200" class="sub-text">TECHNOLOGIES</text>
+</svg>

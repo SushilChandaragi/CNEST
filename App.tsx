@@ -11,7 +11,7 @@ import Careers from './pages/Careers';
 import ContactPage from './pages/ContactPage';
 import StudentTeam from './pages/StudentTeam';
 import Events from './pages/Events';
-import Certificates from './pages/Certificates';
+import Startups from './pages/Startups';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -34,11 +34,11 @@ const App: React.FC = () => {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<AboutPage />} />
+              <Route path="/startups" element={<Startups />} />
               <Route path="/gallery" element={<Gallery />} />
               <Route path="/events" element={<Events />} />
-              <Route path="/certificates" element={<Certificates />} />
-              <Route path="/certificate" element={<Certificates />} />
               <Route path="/careers" element={<Careers />} />
+              <Route path="/notices" element={<Careers />} />
               <Route path="/team" element={<StudentTeam />} />
               <Route path="/contact" element={<ContactPage />} />
             </Routes>

@@ -12,12 +12,12 @@ import {
 export const NAV_ITEMS: NavItem[] = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
+  { label: 'Startups', href: '/startups' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'Events', href: '/events' },
   { label: 'Team', href: '/team' },
-  { label: 'Careers', href: '/careers' },
+  { label: 'Careers / Notices', href: '/careers' },
   { label: 'Contact', href: '/contact' },
-  { label: 'Certificates', href: '/certificates' },
 ];
 
 export const SERVICES: ServiceItem[] = [
@@ -55,6 +55,3 @@ export const SERVICES: ServiceItem[] = [
 
 // Paste the Google Apps Script Web App URL after deployment
 export const CONTACT_FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxA-z4x3MrvQS6BDDshhooCx0NYpOpzntrseaYLXsPF6zLl0nIRvI8nsdlO7eCtNx44mA/exec";
-
-// Google Apps Script Web App URL for FLEDGE '26 Certificate verification
-export const CERTIFICATE_ENDPOINT = "https://script.google.com/macros/s/AKfycbyqKzVS-qq1dPByDEFnPsqM2nZeRayVLYoYeKBEQxrqPAmnNyzgxg8jRlJplKeTsws0/exec";

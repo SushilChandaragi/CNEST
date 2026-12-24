@@ -29,10 +29,10 @@ const Footer: React.FC = () => {
             <ul className="space-y-2 text-sm text-gray-400 dark:text-gray-400">
               <li><Link to="/" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">Home</Link></li>
               <li><Link to="/about" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">About</Link></li>
+              <li><Link to="/startups" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">Startups</Link></li>
               <li><Link to="/gallery" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">Gallery</Link></li>
               <li><Link to="/events" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">Events</Link></li>
-              <li><Link to="/certificates" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">Certificates</Link></li>
-              <li><Link to="/careers" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">Careers</Link></li>
+              <li><Link to="/careers" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">Careers / Notices</Link></li>
               <li><Link to="/contact" className="hover:text-blue-400 dark:hover:text-blue-400 transition-colors">Contact</Link></li>
             </ul>
           </div>
